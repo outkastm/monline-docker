@@ -1,0 +1,181 @@
+[en-us]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Self-hosted subscription, recurring payment, and monthly budget tracking platform with calendar views, multi-currency support, and local SQLite storage."
+release_note = "Bundles Monline v1.26.3 from official Docker Hub image"
+important = "1. Runs as Docker container monline-outkastm on port 3240 (UID/GID 1000:1000)<br/>2. Persistent data is stored under the app's DockerAppData folder (/data/monline)<br/>3. Complete the guided setup wizard on first launch at http://<NAS_IP>:3240"
+
+[de-de]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Selbstgehostete Plattform zur Verwaltung von Abonnements, wiederkehrenden Zahlungen und Monatsbudgets mit Kalenderansicht, Mehrwährungsunterstützung und lokalem SQLite-Speicher."
+release_note = "Enthält Monline v1.26.3 vom offiziellen Docker-Hub-Image"
+important = "1. Läuft als Docker-Container monline-outkastm auf Port 3240 (UID/GID 1000:1000)<br/>2. Dauerhafte Daten werden im DockerAppData-Ordner der App (/data/monline) gespeichert<br/>3. Schließen Sie beim ersten Start den Einrichtungsassistenten unter http://<NAS_IP>:3240 ab"
+
+[es-es]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Plataforma autoalojada para el seguimiento de suscripciones, pagos recurrentes y presupuestos mensuales con vista de calendario, soporte multidivisa y almacenamiento SQLite local."
+release_note = "Incluye Monline v1.26.3 desde la imagen oficial de Docker Hub"
+important = "1. Se ejecuta como contenedor Docker monline-outkastm en el puerto 3240 (UID/GID 1000:1000)<br/>2. Los datos persistentes se guardan en la carpeta DockerAppData de la aplicación (/data/monline)<br/>3. Complete el asistente de configuración guiada en el primer inicio en http://<NAS_IP>:3240"
+
+[fr-fr]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Plateforme auto-hébergée de suivi des abonnements, paiements récurrents et budgets mensuels avec vue calendrier, prise en charge multidevise et stockage SQLite local."
+release_note = "Intègre Monline v1.26.3 depuis l'image officielle Docker Hub"
+important = "1. S'exécute dans le conteneur Docker monline-outkastm sur le port 3240 (UID/GID 1000:1000)<br/>2. Les données persistantes sont stockées dans le dossier DockerAppData de l'application (/data/monline)<br/>3. Terminez l'assistant de configuration guidée au premier lancement sur http://<NAS_IP>:3240"
+
+[hu-hu]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Önállóan üzemeltetett előfizetés-, ismétlődő fizetés- és havi költségvetés-követő platform naptárnézettel, többvalutás támogatással és helyi SQLite tárolással."
+release_note = "A hivatalos Docker Hub képfájlból származó Monline v1.26.3 verziót tartalmazza"
+important = "1. A monline-outkastm Docker-konténerként fut a 3240-es porton (UID/GID 1000:1000)<br/>2. Az állandó adatok az alkalmazás DockerAppData mappájában (/data/monline) tárolódnak<br/>3. Első indításkor fejezze be a telepítővarázslót a http://<NAS_IP>:3240 címen"
+
+[it-it]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Piattaforma self-hosted per monitorare abbonamenti, pagamenti ricorrenti e budget mensili con vista calendario, supporto multivaluta e archiviazione locale SQLite."
+release_note = "Include Monline v1.26.3 dall'immagine ufficiale Docker Hub"
+important = "1. Viene eseguito come container Docker monline-outkastm sulla porta 3240 (UID/GID 1000:1000)<br/>2. I dati persistenti vengono salvati nella cartella DockerAppData dell'app (/data/monline)<br/>3. Completa la configurazione guidata al primo avvio su http://<NAS_IP>:3240"
+
+[ja-jp]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "カレンダー表示、多通貨対応、ローカルSQLiteストレージを備えた、セルフホスト型のサブスクリプション・定期支払い・月間予算管理プラットフォームです。"
+release_note = "公式Docker HubイメージのMonline v1.26.3を同梱"
+important = "1. Dockerコンテナ monline-outkastm としてポート3240（UID/GID 1000:1000）で動作します<br/>2. 永続データはアプリのDockerAppDataフォルダー（/data/monline）に保存されます<br/>3. 初回起動時に http://<NAS_IP>:3240 で初期設定ウィザードを完了してください"
+
+[ko-kr]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "캘린더 보기, 다중 통화 지원 및 로컬 SQLite 저장소를 갖춘 셀프 호스팅 구독, 정기 결제 및 월간 예산 관리 플랫폼입니다."
+release_note = "공식 Docker Hub 이미지의 Monline v1.26.3 포함"
+important = "1. 포트 3240(UID/GID 1000:1000)에서 monline-outkastm Docker 컨테이너로 실행됩니다<br/>2. 영구 데이터는 앱의 DockerAppData 폴더(/data/monline)에 저장됩니다<br/>3. 첫 실행 시 http://<NAS_IP>:3240 에서 안내 설정 마법사를 완료하세요"
+
+[pl-pl]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Samodzielnie hostowana platforma do śledzenia subskrypcji, płatności cyklicznych i miesięcznego budżetu z widokiem kalendarza, obsługą wielu walut i lokalną bazą SQLite."
+release_note = "Zawiera Monline v1.26.3 z oficjalnego obrazu Docker Hub"
+important = "1. Działa jako kontener Docker monline-outkastm na porcie 3240 (UID/GID 1000:1000)<br/>2. Trwałe dane są przechowywane w folderze DockerAppData aplikacji (/data/monline)<br/>3. Przy pierwszym uruchomieniu ukończ kreator konfiguracji pod adresem http://<NAS_IP>:3240"
+
+[pt-pt]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Plataforma auto-hospedada para gerir subscrições, pagamentos recorrentes e orçamentos mensais com vista de calendário, suporte multimoeda e armazenamento local SQLite."
+release_note = "Inclui Monline v1.26.3 a partir da imagem oficial do Docker Hub"
+important = "1. Executa como contentor Docker monline-outkastm na porta 3240 (UID/GID 1000:1000)<br/>2. Os dados persistentes são guardados na pasta DockerAppData da aplicação (/data/monline)<br/>3. Conclua o assistente de configuração inicial no primeiro arranque em http://<NAS_IP>:3240"
+
+[ru-ru]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Самостоятельно размещаемая платформа для учёта подписок, регулярных платежей и месячного бюджета с календарём, поддержкой нескольких валют и локальным хранилищем SQLite."
+release_note = "Включает Monline v1.26.3 из официального образа Docker Hub"
+important = "1. Работает как Docker-контейнер monline-outkastm на порту 3240 (UID/GID 1000:1000)<br/>2. Постоянные данные хранятся в папке DockerAppData приложения (/data/monline)<br/>3. При первом запуске пройдите мастер настройки по адресу http://<NAS_IP>:3240"
+
+[tr-tr]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Takvim görünümü, çoklu para birimi desteği ve yerel SQLite depolaması ile abonelik, düzenli ödeme ve aylık bütçe takibi sağlayan kendi sunucunuzda barındırılan platform."
+release_note = "Resmi Docker Hub imajından Monline v1.26.3 sürümünü içerir"
+important = "1. 3240 numaralı bağlantı noktasında monline-outkastm Docker kapsayıcısı olarak çalışır (UID/GID 1000:1000)<br/>2. Kalıcı veriler uygulamanın DockerAppData klasöründe (/data/monline) saklanır<br/>3. İlk açılışta http://<NAS_IP>:3240 adresinden kurulum sihirbazını tamamlayın"
+
+[zh-cn]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "自托管订阅、周期性付款与月度预算管理平台，支持日历视图、多币种管理及本地 SQLite 存储。"
+release_note = "打包自官方 Docker Hub 镜像 Monline v1.26.3"
+important = "1. 作为 Docker 容器 monline-outkastm 运行在 3240 端口（UID/GID 1000:1000）<br/>2. 持久化数据保存在应用的 DockerAppData 目录中（/data/monline）<br/>3. 首次启动请访问 http://<NAS_IP>:3240 完成引导式初始配置"
+
+[zh-hk]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "自託管訂閱、定期付款與每月預算管理平台，支援日曆檢視、多幣種管理及本地 SQLite 儲存。"
+release_note = "封裝自官方 Docker Hub 映像 Monline v1.26.3"
+important = "1. 作為 Docker 容器 monline-outkastm 運行於 3240 埠（UID/GID 1000:1000）<br/>2. 持久化資料儲存在應用程式的 DockerAppData 資料夾中（/data/monline）<br/>3. 首次啟動請前往 http://<NAS_IP>:3240 完成引導式初始設定"
+
+[cs-cz]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Samoobslužně hostovaná platforma pro sledování předplatného, opakovaných plateb a měsíčního rozpočtu s kalendářem, podporou více měn a lokálním úložištěm SQLite."
+release_note = "Obsahuje Monline v1.26.3 z oficiálního obrazu Docker Hub"
+important = "1. Běží jako Docker kontejner monline-outkastm na portu 3240 (UID/GID 1000:1000)<br/>2. Trvalá data jsou uložena ve složce DockerAppData aplikace (/data/monline)<br/>3. Při prvním spuštění dokončete průvodce nastavením na adrese http://<NAS_IP>:3240"
+
+[da-dk]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Selvhostet platform til sporing af abonnementer, tilbagevendende betalinger og månedlige budgetter med kalendervisning, flervalutaunderstøttelse og lokal SQLite-lagring."
+release_note = "Indeholder Monline v1.26.3 fra det officielle Docker Hub-image"
+important = "1. Kører som Docker-containeren monline-outkastm på port 3240 (UID/GID 1000:1000)<br/>2. Vedvarende data gemmes i appens DockerAppData-mappe (/data/monline)<br/>3. Gennemfør opsætningsguiden ved første opstart på http://<NAS_IP>:3240"
+
+[nl-nl]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Zelfgehost platform voor het bijhouden van abonnementen, terugkerende betalingen en maandbudgetten met kalenderweergave, ondersteuning voor meerdere valuta's en lokale SQLite-opslag."
+release_note = "Bevat Monline v1.26.3 van de officiële Docker Hub-image"
+important = "1. Draait als Docker-container monline-outkastm op poort 3240 (UID/GID 1000:1000)<br/>2. Persistente gegevens worden opgeslagen in de DockerAppData-map van de app (/data/monline)<br/>3. Voltooi de installatiewizard bij de eerste keer starten op http://<NAS_IP>:3240"
+
+[nb-no]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Selvhostet plattform for sporing av abonnementer, faste betalinger og månedsbudsjett med kalendervisning, støtte for flere valutaer og lokal SQLite-lagring."
+release_note = "Inkluderer Monline v1.26.3 fra offisielt Docker Hub-image"
+important = "1. Kjører som Docker-beholderen monline-outkastm på port 3240 (UID/GID 1000:1000)<br/>2. Vedvarende data lagres i appens DockerAppData-mappe (/data/monline)<br/>3. Fullfør oppsettsveiviseren ved første oppstart på http://<NAS_IP>:3240"
+
+[sv-se]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Självhostad plattform för att spåra prenumerationer, återkommande betalningar och månadsbudgetar med kalendervy, stöd för flera valutor och lokal SQLite-lagring."
+release_note = "Innehåller Monline v1.26.3 från den officiella Docker Hub-avbildningen"
+important = "1. Körs som Docker-containern monline-outkastm på port 3240 (UID/GID 1000:1000)<br/>2. Beständiga data lagras i appens DockerAppData-mapp (/data/monline)<br/>3. Slutför installationsguiden vid första starten på http://<NAS_IP>:3240"
+
+[el-gr]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Αυτοφιλοξενούμενη πλατφόρμα παρακολούθησης συνδρομών, επαναλαμβανόμενων πληρωμών και μηνιαίου προϋπολογισμού με προβολή ημερολογίου, υποστήριξη πολλαπλών νομισμάτων και τοπική αποθήκευση SQLite."
+release_note = "Περιλαμβάνει το Monline v1.26.3 από την επίσημη εικόνα του Docker Hub"
+important = "1. Εκτελείται ως κοντέινερ Docker monline-outkastm στη θύρα 3240 (UID/GID 1000:1000)<br/>2. Τα μόνιμα δεδομένα αποθηκεύονται στον φάκελο DockerAppData της εφαρμογής (/data/monline)<br/>3. Ολοκληρώστε τον οδηγό αρχικής ρύθμισης στην πρώτη εκκίνηση στη διεύθυνση http://<NAS_IP>:3240"
+
+[ro-ro]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Platformă auto-găzduită pentru urmărirea abonamentelor, plăților recurente și bugetului lunar, cu vizualizare calendar, suport multivalută și stocare locală SQLite."
+release_note = "Include Monline v1.26.3 din imaginea oficială Docker Hub"
+important = "1. Rulează ca container Docker monline-outkastm pe portul 3240 (UID/GID 1000:1000)<br/>2. Datele persistente sunt stocate în folderul DockerAppData al aplicației (/data/monline)<br/>3. Finalizați asistentul de configurare la prima pornire la adresa http://<NAS_IP>:3240"
+
+[th-th]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "แพลตฟอร์มโฮสต์เองสำหรับติดตามการสมัครสมาชิก การชำระเงินแบบประจำ และงบประมาณรายเดือน พร้อมมุมมองปฏิทิน รองรับหลายสกุลเงิน และจัดเก็บข้อมูลด้วย SQLite ในเครื่อง"
+release_note = "รวม Monline v1.26.3 จากอิมเมจ Docker Hub อย่างเป็นทางการ"
+important = "1. ทำงานเป็นคอนเทนเนอร์ Docker monline-outkastm บนพอร์ต 3240 (UID/GID 1000:1000)<br/>2. ข้อมูลถาวรถูกจัดเก็บไว้ในโฟลเดอร์ DockerAppData ของแอป (/data/monline)<br/>3. ดำเนินการตั้งค่าเริ่มต้นผ่านตัวช่วยเมื่อเปิดใช้งานครั้งแรกที่ http://<NAS_IP>:3240"
+
+[vi-vn]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Nền tảng tự lưu trữ để theo dõi gói đăng ký, thanh toán định kỳ và ngân sách hàng tháng với chế độ xem lịch, hỗ trợ đa tiền tệ và lưu trữ SQLite cục bộ."
+release_note = "Đóng gói Monline v1.26.3 từ image Docker Hub chính thức"
+important = "1. Chạy dưới dạng container Docker monline-outkastm trên cổng 3240 (UID/GID 1000:1000)<br/>2. Dữ liệu bền vững được lưu trong thư mục DockerAppData của ứng dụng (/data/monline)<br/>3. Hoàn tất trình hướng dẫn thiết lập trong lần khởi chạy đầu tiên tại http://<NAS_IP>:3240"
+
+[id-id]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "Platform self-hosted untuk melacak langganan, pembayaran berulang, dan anggaran bulanan dengan tampilan kalender, dukungan multibahasa dan multimata uang, serta penyimpanan SQLite lokal."
+release_note = "Menyertakan Monline v1.26.3 dari image resmi Docker Hub"
+important = "1. Berjalan sebagai kontainer Docker monline-outkastm pada port 3240 (UID/GID 1000:1000)<br/>2. Data persisten disimpan di folder DockerAppData aplikasi (/data/monline)<br/>3. Selesaikan panduan pengaturan awal saat pertama kali dijalankan di http://<NAS_IP>:3240"
+
+[ar-sa]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "منصة مستضافة ذاتياً لتتبع الاشتراكات والمدفوعات المتكررة والميزانية الشهرية مع عرض التقويم ودعم العملات المتعددة وتخزين SQLite محلي."
+release_note = "يتضمن Monline v1.26.3 من صورة Docker Hub الرسمية"
+important = "1. يعمل كحاوية Docker باسم monline-outkastm على المنفذ 3240 (UID/GID 1000:1000)<br/>2. يتم حفظ البيانات الدائمة في مجلد DockerAppData الخاص بالتطبيق (/data/monline)<br/>3. أكمل معالج الإعداد الإرشادي عند التشغيل الأول عبر http://<NAS_IP>:3240"
+
+[he-il]
+name = "Monline"
+auth = "Çağlar Yalçın"
+descript = "פלטפורמה באירוח עצמי למעקב אחר מנויים, תשלומים חוזרים ותקציב חודשי עם תצוגת לוח שנה, תמיכה במספר מטבעות ואחסון SQLite מקומי."
+release_note = "כולל את Monline v1.26.3 מתמונת ה-Docker Hub הרשמית"
+important = "1. פועל כמכולת Docker בשם monline-outkastm בפורט 3240 (UID/GID 1000:1000)<br/>2. נתונים קבועים נשמרים בתיקיית DockerAppData של האפליקציה (/data/monline)<br/>3. השלם את אשף ההגדרה הראשונית בהפעלה הראשונה בכתובת http://<NAS_IP>:3240"
